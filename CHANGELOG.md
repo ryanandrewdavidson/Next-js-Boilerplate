@@ -1,3 +1,18 @@
+# 1.0.0 (2025-05-16)
+
+
+### Features
+
+* Allow QAPage to set URL for author ([#1479](https://github.com/ryanandrewdavidson/Next-js-Boilerplate/issues/1479)) ([dd838cb](https://github.com/ryanandrewdavidson/Next-js-Boilerplate/commit/dd838cb125f14eb921bc83db05c671b8c85598cc))
+* Allow QAPage to set URL for author ([#1479](https://github.com/ryanandrewdavidson/Next-js-Boilerplate/issues/1479)) ([0e9df5a](https://github.com/ryanandrewdavidson/Next-js-Boilerplate/commit/0e9df5af5474b92d32fcaba066604df82be21635))
+* Allow QAPage to set URL for author ([#1479](https://github.com/ryanandrewdavidson/Next-js-Boilerplate/issues/1479)) ([2d346b8](https://github.com/ryanandrewdavidson/Next-js-Boilerplate/commit/2d346b820aa8ef8f46968f31795a1788838fc0a1))
+* Allow QAPage to set URL for author ([#1479](https://github.com/ryanandrewdavidson/Next-js-Boilerplate/issues/1479)) ([4b3aa59](https://github.com/ryanandrewdavidson/Next-js-Boilerplate/commit/4b3aa59f132967530fc1be40c1ce49e98df6e7e3))
+* Allow QAPage to set URL for author ([#1479](https://github.com/ryanandrewdavidson/Next-js-Boilerplate/issues/1479)) ([8b8d3e3](https://github.com/ryanandrewdavidson/Next-js-Boilerplate/commit/8b8d3e3b309bb16c1e05f4f412f573eaa12ce063))
+* Allow QAPage to set URL for author ([#1479](https://github.com/ryanandrewdavidson/Next-js-Boilerplate/issues/1479)) ([ff6a24c](https://github.com/ryanandrewdavidson/Next-js-Boilerplate/commit/ff6a24ccdcd5c08d4dd117d75f969d49e245459f))
+* Allow QAPage to set URL for author ([#1479](https://github.com/ryanandrewdavidson/Next-js-Boilerplate/issues/1479)) ([43f6c63](https://github.com/ryanandrewdavidson/Next-js-Boilerplate/commit/43f6c6399ceb0377db3bc435f58edf2c604d3a28))
+* Allow QAPage to set URL for author ([#1479](https://github.com/ryanandrewdavidson/Next-js-Boilerplate/issues/1479)) ([0f41400](https://github.com/ryanandrewdavidson/Next-js-Boilerplate/commit/0f41400092643c6bcad3b8fe706e28115434305d))
+* Allow QAPage to set URL for author ([#1479](https://github.com/ryanandrewdavidson/Next-js-Boilerplate/issues/1479)) ([223394c](https://github.com/ryanandrewdavidson/Next-js-Boilerplate/commit/223394c606ff6e25c5e8ccf78dd52470553a74cf))
+
 ## [3.67.2](https://github.com/ixartz/Next-js-Boilerplate/compare/v3.67.1...v3.67.2) (2025-05-09)
 
 
